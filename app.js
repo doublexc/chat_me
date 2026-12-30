@@ -163,7 +163,7 @@ function renderAdminReply(text, timestamp, sender) {
       <span>${titleText}</span>
       <span style="font-weight: normal; color: #6b7280;">${timeString}</span>
     </div>
-    <div style="font-size: 23px; font-weight: bold; color: #1f2937; line-height: 1.35; word-break: break-word;">
+    <div style="font-size: 20px; font-weight: bold; color: #1f2937; line-height: 1.35; word-break: break-word;">
       ${escapeHtml(text)}
     </div>
   `;
